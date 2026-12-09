@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>@font-face{font-family:Pop;src:url(/Poppins-Bold.ttf)} html,body{margin:0;background:#000;overflow:hidden}
+#gl,#ov{position:absolute;left:0;top:0;width:1080px;height:1920px}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body><canvas id="gl"></canvas><canvas id="ov" width="1080" height="1920"></canvas>
+<script type="module">
+import {renderFrame, W, H} from './engine.js';
+import {captionWords} from './kit.js';
+import {AW} from './timing_alien.js';
+import * as A from './shots_alien.js';
+const END = 60;
+const SHOTS = [
+  ['moon', 0, 5.05, A.shotMoon], ['city', 5.05, 9.05, A.shotAlienCity], ['scope', 9.05, 14.2, A.shotTelescope],
+  ['vCity', 14.2, 15.95, A.shotView('city')], ['rNo', 15.95, 16.5, A.shotReact('no')], ['vHum', 16.5, 17.6, A.shotView('humans')],
+  ['rGrab', 17.6, 18.75, A.shotReact('grab')], ['vJung', 18.75, 19.85, A.shotView('jungle')], ['rJump', 19.85, 20.4, A.shotReact('jump')],
+  ['ride', 20.4, 22.5, A.shotBeamRide], ['wide', 22.5, 26.75, A.shotBeamWide], ['dino', 26.75, 28.75, A.shotDinoEarth], ['cheer', 28.75, 29.8, A.shotCheer],
+  ['andro', 29.8, 34.9, A.shotAndromeda], ['slice', 34.9, 38.3, A.shotSlice], ['before', 38.3, 40.6, A.shotBeforeHumans],
+  ['life', 40.6, 46.2, A.shotLife], ['final', 46.2, END, A.shotFinale()],
+];
+window.END = END; window.SHOTS = SHOTS.map(s => [s[0], s[1], s[2]]);
+const cache = new Map(); window.CACHE = cache;
+function dispose(s) { s.scene.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.material) { const ms = Array.isArray(o.material) ? o.material : [o.material]; ms.forEach(m => { m.dispose(); }); } }); }
+function get(i) { if (!cache.has(i)) { cache.set(i, SHOTS[i][3]()); for (const k of [...cache.keys()]) if (k < i - 1) { dispose(cache.get(k)); cache.delete(k); } } return cache.get(i); }
+function shotIndex(t) { for (let i = 0; i < SHOTS.length; i++) if (t < SHOTS[i][2]) return i; return SHOTS.length - 1; }
+const ov = document.getElementById('ov').getContext('2d');
+window.renderAt = (gt, samples = 1) => {
+  const i = shotIndex(gt); const sh = get(i); const t0 = SHOTS[i][1], t1 = SHOTS[i][2]; let res = null;
+  renderFrame((st) => { const lt = Math.min(Math.max(st - t0, 0), t1 - t0 - 1e-4); res = sh.update(lt, st); return {scene: res.scene || sh.scene, cam: res.cam || sh.cam, look: res.look}; }, gt, 1 / 30, samples);
+  res = sh.update(Math.min(gt - t0, t1 - t0 - 1e-4), gt);
+  ov.clearRect(0, 0, W, H); if (res.overlay) res.overlay(ov, gt - t0); if (!window.NOCAP) captionWords(ov, gt, AW);
+  return SHOTS[i][0];
+};
+await document.fonts.load('60px Pop'); window.READY = true;
+</script></body></html>
