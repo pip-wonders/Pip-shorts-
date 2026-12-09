@@ -1,0 +1,29 @@
+name: Mix voiceover
+on:
+  push:
+    paths: ['jobs/*.json']
+permissions:
+  contents: write
+jobs:
+  mix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq
+      - name: Mix every pending job
+        run: |
+          set -e
+          for j in jobs/*.json; do
+            out=$(jq -r .out "$j")
+            [ -f "$out" ] && continue
+            bed=$(jq -r .bed "$j")
+            curl -fsSL "$(jq -r .voice_url "$j")" -o /tmp/voice.mp3
+            ffmpeg -v error -y -i "$bed" -i /tmp/voice.mp3 -filter_complex "[1:a]aformat=channel_layouts=stereo,volume=1.6[vo];[0:a][vo]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 44100 -movflags +faststart "$out"
+            mkdir -p voices && cp /tmp/voice.mp3 "voices/$(basename "$out" .mp4).mp3"
+          done
+      - name: Commit results
+        run: |
+          git config user.name "pip-bot"; git config user.email "pip-bot@users.noreply.github.com"
+          git add videos voices
+          git diff --cached --quiet || (git commit -m "Mix voiceover" && git push)
