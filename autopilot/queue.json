@@ -15,7 +15,11 @@
     {"slug": "kiruna-church", "file": "videos/2026-12-14-kiruna-church.mp4", "handled_by": "chat",
      "title": "Sweden Drove a Whole Church Across Town #shorts",
      "caption": "600 tons, 224 wheels, 5 km ⛪ #sweden #kiruna #engineering #didyouknow",
-     "posted": {"youtube": "scheduled 2026-12-17 by chat", "instagram": "scheduled 2026-12-16 by chat", "tiktok": "by chat"}}
+     "posted": {"youtube": "scheduled 2026-12-17 by chat", "instagram": "scheduled 2026-12-16 by chat", "tiktok": "by chat"}},
+    {"slug": "big-bang-pigeon-poop", "file": "videos/2026-12-15-big-bang-pigeon-poop.mp4", "handled_by": "autopilot",
+     "title": "They Heard the Big Bang and Blamed Pigeon Poop #shorts",
+     "caption": "They scrubbed out the pigeon poop. The noise was the Big Bang 🐦💥 #space #bigbang #science #didyouknow",
+     "posted": {"youtube": null, "instagram": null, "tiktok": null}}
   ],
   "autopilot_posting_starts": "2026-12-18",
   "topics_done": [
@@ -23,7 +27,8 @@
     "other universes", "why train tracks have gaps", "folding paper 42 times reaches the Moon",
     "the universe and Earth are suspiciously fine-tuned for life", "Joseph Jagger beat roulette at Monte Carlo",
     "Leaning Tower of Pisa saved by removing soil", "Mpemba effect (hot water freezing first)",
-    "Golden Gate Bridge color (International Orange vs bumblebee stripes)", "Kiruna, Sweden moving its church and town"
+    "Golden Gate Bridge color (International Orange vs bumblebee stripes)", "Kiruna, Sweden moving its church and town",
+    "Big Bang hum (cosmic microwave background) blamed on pigeon poop, 1964"
   ],
   "notes": "Owner: at most 2 posts a day; never mention AI in captions; TikTok needs the publishing reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2"
 }
