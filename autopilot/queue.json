@@ -1,34 +1,81 @@
 {
-  "videos": [
-    {"slug": "leaning-tower-pisa", "file": "videos/2026-12-14-leaning-tower-pisa.mp4", "handled_by": "chat",
-     "title": "They Saved the Leaning Tower of Pisa by Digging Under It #shorts",
-     "caption": "Engineers saved the Leaning Tower of Pisa by taking dirt OUT from under it 🤯 #pisa #engineering #history #didyouknow",
-     "posted": {"youtube": "2026-12-14 x6Z3qYnmezc", "instagram": "2026-12-14 18163816228462552", "tiktok": null}},
-    {"slug": "mpemba-effect", "file": "videos/2026-12-14-mpemba-effect.mp4", "handled_by": "chat",
-     "title": "Hot Water Freezes Faster Than Cold?! The Mpemba Story #shorts",
-     "caption": "A kid got laughed at for this... then a physicist proved him right 🧊 #science #physics #mpembaeffect #didyouknow",
-     "posted": {"youtube": "scheduled 2026-12-15 by chat", "instagram": "scheduled 2026-12-15 by chat", "tiktok": "by chat"}},
-    {"slug": "golden-gate-bumblebee", "file": "videos/2026-12-14-golden-gate-bumblebee.mp4", "handled_by": "chat",
-     "title": "The Golden Gate Bridge Was Almost a Bumblebee #shorts",
-     "caption": "The Navy wanted it black and yellow 🐝 #goldengatebridge #history #sanfrancisco #didyouknow",
-     "posted": {"youtube": "scheduled 2026-12-16 by chat", "instagram": "scheduled 2026-12-15 by chat", "tiktok": "by chat"}},
-    {"slug": "kiruna-church", "file": "videos/2026-12-14-kiruna-church.mp4", "handled_by": "chat",
-     "title": "Sweden Drove a Whole Church Across Town #shorts",
-     "caption": "600 tons, 224 wheels, 5 km ⛪ #sweden #kiruna #engineering #didyouknow",
-     "posted": {"youtube": "scheduled 2026-12-17 by chat", "instagram": "scheduled 2026-12-16 by chat", "tiktok": "by chat"}},
-    {"slug": "big-bang-pigeon-poop", "file": "videos/2026-12-15-big-bang-pigeon-poop.mp4", "handled_by": "autopilot",
-     "title": "They Heard the Big Bang and Blamed Pigeon Poop #shorts",
-     "caption": "They scrubbed out the pigeon poop. The noise was the Big Bang 🐦💥 #space #bigbang #science #didyouknow",
-     "posted": {"youtube": null, "instagram": null, "tiktok": null}}
-  ],
-  "autopilot_posting_starts": "2026-12-18",
-  "topics_done": [
-    "an apple thrown off Earth that leaves forever", "the biggest star", "what aliens would see of Earth",
-    "other universes", "why train tracks have gaps", "folding paper 42 times reaches the Moon",
-    "the universe and Earth are suspiciously fine-tuned for life", "Joseph Jagger beat roulette at Monte Carlo",
-    "Leaning Tower of Pisa saved by removing soil", "Mpemba effect (hot water freezing first)",
-    "Golden Gate Bridge color (International Orange vs bumblebee stripes)", "Kiruna, Sweden moving its church and town",
-    "Big Bang hum (cosmic microwave background) blamed on pigeon poop, 1964"
-  ],
-  "notes": "Owner: at most 2 posts a day; never mention AI in captions; TikTok needs the publishing reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2"
+ "videos": [
+  {
+   "slug": "leaning-tower-pisa",
+   "file": "videos/2026-12-14-leaning-tower-pisa.mp4",
+   "handled_by": "chat",
+   "title": "They Saved the Leaning Tower of Pisa by Digging Under It #shorts",
+   "caption": "Engineers saved the Leaning Tower of Pisa by taking dirt OUT from under it 🤯 #pisa #engineering #history #didyouknow",
+   "posted": {
+    "youtube": "2026-12-14 x6Z3qYnmezc",
+    "instagram": "2026-12-14 18163816228462552",
+    "tiktok": null
+   }
+  },
+  {
+   "slug": "mpemba-effect",
+   "file": "videos/2026-12-14-mpemba-effect.mp4",
+   "handled_by": "chat",
+   "title": "Hot Water Freezes Faster Than Cold?! The Mpemba Story #shorts",
+   "caption": "A kid got laughed at for this... then a physicist proved him right 🧊 #science #physics #mpembaeffect #didyouknow",
+   "posted": {
+    "youtube": "2026-12-15 KfdpZS1R6Yw",
+    "instagram": "2026-12-15 17876668992642738",
+    "tiktok": "by chat"
+   }
+  },
+  {
+   "slug": "golden-gate-bumblebee",
+   "file": "videos/2026-12-14-golden-gate-bumblebee.mp4",
+   "handled_by": "chat",
+   "title": "The Golden Gate Bridge Was Almost a Bumblebee #shorts",
+   "caption": "The Navy wanted it black and yellow 🐝 #goldengatebridge #history #sanfrancisco #didyouknow",
+   "posted": {
+    "youtube": "scheduled 2026-12-16 by chat",
+    "instagram": "scheduled 2026-12-15 by chat",
+    "tiktok": "by chat"
+   }
+  },
+  {
+   "slug": "kiruna-church",
+   "file": "videos/2026-12-14-kiruna-church.mp4",
+   "handled_by": "chat",
+   "title": "Sweden Drove a Whole Church Across Town #shorts",
+   "caption": "600 tons, 224 wheels, 5 km ⛪ #sweden #kiruna #engineering #didyouknow",
+   "posted": {
+    "youtube": "scheduled 2026-12-17 by chat",
+    "instagram": "scheduled 2026-12-16 by chat",
+    "tiktok": "by chat"
+   }
+  },
+  {
+   "slug": "big-bang-pigeon-poop",
+   "file": "videos/2026-12-15-big-bang-pigeon-poop.mp4",
+   "handled_by": "autopilot",
+   "title": "They Heard the Big Bang and Blamed Pigeon Poop #shorts",
+   "caption": "They scrubbed out the pigeon poop. The noise was the Big Bang 🐦💥 #space #bigbang #science #didyouknow",
+   "posted": {
+    "youtube": null,
+    "instagram": null,
+    "tiktok": null
+   }
+  }
+ ],
+ "autopilot_posting_starts": "2026-12-18",
+ "topics_done": [
+  "an apple thrown off Earth that leaves forever",
+  "the biggest star",
+  "what aliens would see of Earth",
+  "other universes",
+  "why train tracks have gaps",
+  "folding paper 42 times reaches the Moon",
+  "the universe and Earth are suspiciously fine-tuned for life",
+  "Joseph Jagger beat roulette at Monte Carlo",
+  "Leaning Tower of Pisa saved by removing soil",
+  "Mpemba effect (hot water freezing first)",
+  "Golden Gate Bridge color (International Orange vs bumblebee stripes)",
+  "Kiruna, Sweden moving its church and town",
+  "Big Bang hum (cosmic microwave background) blamed on pigeon poop, 1964"
+ ],
+ "notes": "Owner: at most 2 posts a day; never mention AI in captions; TikTok needs the publishing reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2"
 }
