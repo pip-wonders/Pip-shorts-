@@ -59,6 +59,18 @@
     "instagram": null,
     "tiktok": null
    }
+  },
+  {
+   "slug": "pitch-drop",
+   "file": "videos/2026-12-16-pitch-drop.mp4",
+   "handled_by": "autopilot",
+   "title": "He Watched This Drip for 52 Years and Missed Every Drop #shorts",
+   "caption": "52 years on the job. Zero drops seen 💧 #science #physics #pitchdrop #didyouknow",
+   "posted": {
+    "youtube": null,
+    "instagram": null,
+    "tiktok": null
+   }
   }
  ],
  "autopilot_posting_starts": "2026-12-18",
@@ -75,7 +87,8 @@
   "Mpemba effect (hot water freezing first)",
   "Golden Gate Bridge color (International Orange vs bumblebee stripes)",
   "Kiruna, Sweden moving its church and town",
-  "Big Bang hum (cosmic microwave background) blamed on pigeon poop, 1964"
+  "Big Bang hum (cosmic microwave background) blamed on pigeon poop, 1964",
+  "Pitch drop experiment, University of Queensland (longest-running lab experiment, John Mainstone missed every drop)"
  ],
  "notes": "Owner: at most 2 posts a day; never mention AI in captions; TikTok needs the publishing reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2"
 }
