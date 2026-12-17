@@ -70,9 +70,9 @@ and push it at the end of every run.
   ends with " #shorts", description = caption. Windsor free plan: 1 YouTube upload per day (resets
   midnight Pacific). If the limit error comes back, leave it for the next run.
 - Instagram: instagram_create_video_post, share_to_feed true, caption.
-- TikTok: tiktok_organic_create_video_post. Until the owner reconnects TikTok with video publishing
-  at https://onboard.windsor.ai/app/tiktok_organic_v2 it fails with a scope error; then skip TikTok
-  and remind the owner once per day at most.
+- TikTok: do NOT post. TikTok only downloads from domains verified for Windsor's TikTok app and refuses
+  raw.githubusercontent.com links (checked Dec 17), so the owner posts TikTok by hand. Mark tiktok as
+  "manual" in queue.json and mention the new video's GitHub link in the end-of-run message.
 - Cadence: at most ONE new post per platform per run (owner wants at most 2 posts a day), oldest
   unposted video first. The four Dec 14 videos are posted by reminders in the original chat until
   Dec 17; autopilot never posts those (`handled_by: chat`), and posts its own videos from Dec 18 on.
