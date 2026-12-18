@@ -95,6 +95,18 @@
     "instagram": null,
     "tiktok": "manual (TikTok refuses GitHub links)"
    }
+  },
+  {
+   "slug": "chicago-lifted-city-block",
+   "file": "videos/2026-12-18-chicago-lifted-city-block.mp4",
+   "handled_by": "autopilot",
+   "title": "600 Men Lifted a Whole City Block With People Inside #shorts",
+   "caption": "35,000 tons, 6,000 giant screws, and the shops stayed open 🏙️🔩 #chicago #history #engineering #didyouknow",
+   "posted": {
+    "youtube": null,
+    "instagram": null,
+    "tiktok": "manual (TikTok refuses GitHub links)"
+   }
   }
  ],
  "autopilot_posting_starts": "2026-12-18",
@@ -114,7 +126,8 @@
   "Big Bang hum (cosmic microwave background) blamed on pigeon poop, 1964",
   "Pitch drop experiment, University of Queensland (longest-running lab experiment, John Mainstone missed every drop)",
   "28,800 bath toys (Friendly Floatees) lost in the Pacific in 1992 that mapped ocean currents",
-  "The first webcam watched a coffee pot (Trojan Room, Cambridge, 1991)"
+  "The first webcam watched a coffee pot (Trojan Room, Cambridge, 1991)",
+  "Raising of Chicago: 600 men lifted a Lake Street block on 6,000 jackscrews, 1860 (shops stayed open, Tremont House hotel)"
  ],
  "notes": "Owner: at most 2 posts a day; never mention AI in captions. TikTok publishing scope is now granted, but TikTok only pulls video from domains verified for Windsor's app and refuses raw.githubusercontent.com, so TikTok posts are manual for now: the owner uploads in the TikTok app."
 }
