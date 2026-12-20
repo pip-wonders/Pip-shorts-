@@ -119,6 +119,18 @@
     "instagram": null,
     "tiktok": "manual (TikTok refuses GitHub links)"
    }
+  },
+  {
+   "slug": "iceland-elf-rock",
+   "file": "videos/2026-12-20-iceland-elf-rock.mp4",
+   "handled_by": "autopilot",
+   "title": "Iceland Power Washed a Rock to Say Sorry to Elves #shorts",
+   "caption": "They buried an elf's house by accident. Then came the pressure washer 🧝🪨 #iceland #elves #folklore #didyouknow",
+   "posted": {
+    "youtube": null,
+    "instagram": null,
+    "tiktok": "manual (TikTok refuses GitHub links)"
+   }
   }
  ],
  "autopilot_posting_starts": "2026-12-18",
@@ -140,7 +152,8 @@
   "28,800 bath toys (Friendly Floatees) lost in the Pacific in 1992 that mapped ocean currents",
   "The first webcam watched a coffee pot (Trojan Room, Cambridge, 1991)",
   "Raising of Chicago: 600 men lifted a Lake Street block on 6,000 jackscrews, 1860 (shops stayed open, Tremont House hotel)",
-  "Rjukan, Norway: three mirrors on a mountain light a sunless town square (idea 1913, cable car 1928, switched on 2013)"
+  "Rjukan, Norway: three mirrors on a mountain light a sunless town square (idea 1913, cable car 1928, switched on 2013)",
+  "Iceland's Elf Lady Stone (Siglufjordur): road crew buried it in 2015, mishaps followed, dug up and power washed in 2016"
  ],
  "notes": "Owner: at most 2 posts a day; never mention AI in captions. TikTok publishing scope is now granted, but TikTok only pulls video from domains verified for Windsor's app and refuses raw.githubusercontent.com, so TikTok posts are manual for now: the owner uploads in the TikTok app."
 }
