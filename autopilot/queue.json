@@ -92,7 +92,7 @@
    "caption": "15 scientists, 1 coffee pot, and the world's first webcam ☕📷 #history #internet #coffee #didyouknow",
    "posted": {
     "youtube": null,
-    "instagram": null,
+    "instagram": "2026-12-21 17911046655405291",
     "tiktok": "manual (TikTok refuses GitHub links)"
    }
   },
@@ -131,6 +131,18 @@
     "instagram": null,
     "tiktok": "manual (TikTok refuses GitHub links)"
    }
+  },
+  {
+   "slug": "hubble-glasses",
+   "file": "videos/2026-12-21-hubble-glasses.mp4",
+   "handled_by": "autopilot",
+   "title": "NASA's $1.5 Billion Telescope Needed Glasses #shorts",
+   "caption": "Off by 1/50 of a hair. Fixed by an idea from a shower 🔭🚿 #space #hubble #nasa #didyouknow",
+   "posted": {
+    "youtube": null,
+    "instagram": null,
+    "tiktok": "manual (TikTok refuses GitHub links)"
+   }
   }
  ],
  "autopilot_posting_starts": "2026-12-18",
@@ -153,7 +165,8 @@
   "The first webcam watched a coffee pot (Trojan Room, Cambridge, 1991)",
   "Raising of Chicago: 600 men lifted a Lake Street block on 6,000 jackscrews, 1860 (shops stayed open, Tremont House hotel)",
   "Rjukan, Norway: three mirrors on a mountain light a sunless town square (idea 1913, cable car 1928, switched on 2013)",
-  "Iceland's Elf Lady Stone (Siglufjordur): road crew buried it in 2015, mishaps followed, dug up and power washed in 2016"
+  "Iceland's Elf Lady Stone (Siglufjordur): road crew buried it in 2015, mishaps followed, dug up and power washed in 2016",
+  "Hubble's flawed mirror (2 microns too flat, 1990) fixed by COSTAR 'glasses' in 1993; idea came from a hotel showerhead in Munich"
  ],
- "notes": "Owner: at most 2 posts a day; never mention AI in captions. TikTok publishing scope is now granted, but TikTok only pulls video from domains verified for Windsor's app and refuses raw.githubusercontent.com, so TikTok posts are manual for now: the owner uploads in the TikTok app."
+ "notes": "Owner: at most 2 posts a day; never mention AI in captions. TikTok publishing scope is now granted, but TikTok only pulls video from domains verified for Windsor's app and refuses raw.githubusercontent.com, so TikTok posts are manual for now: the owner uploads in the TikTok app. YouTube: Windsor's 1-upload-a-day limit resets midnight Pacific, which is after this run's start time (00:37 UTC = 16:37 Pacific), so a run can be blocked if an upload already happened that Pacific day."
 }
