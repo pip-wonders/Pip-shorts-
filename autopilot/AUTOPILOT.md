@@ -22,6 +22,14 @@ and push it at the end of every run.
   web-search "ricksclip <topic>" before picking a topic and skip it if he did it.
 
 ## Picking a topic
+- FIRST, read the stats (Windsor for Social Media get_data, date_preset last_28dT; the free plan only reads 30 days):
+  YouTube fields video_title, published_at, video_view_count, video_like_count; Instagram timestamp, media_caption,
+  media_views, media_reach. Rank videos by views and write the top 5 and bottom 3 into queue.json -> "stats"
+  (date + numbers). Pick today's topic to resemble the top performers, not the bottom ones.
+- What has won so far (Dec 21, YouTube views): Golden Gate almost painted like a bumblebee 27.7k, folding paper 42 times
+  22.9k, man who beat roulette 22k, Leaning Tower of Pisa saved 14k, pitch drop 11k (+7k on Instagram, best Reel).
+  Losers: bath toys 2k, Kiruna church 1.8k, pigeon poop / Big Bang 2.5k. Pattern: a famous landmark or object everyone
+  knows, OR one person with a surprising outcome, OR a "what if" with a huge number; the hook works in the title alone.
 - True engineering/history oddities and surprising science, with a twist ending. Past winners: folding
   paper 42 times reaches the Moon (22k views), a fine-tuned universe, a man who beat roulette.
 - Not allowed: weapons or military hardware, violence/gore/disasters with deaths as the hook,
@@ -73,8 +81,11 @@ and push it at the end of every run.
 - TikTok: do NOT post. TikTok only downloads from domains verified for Windsor's TikTok app and refuses
   raw.githubusercontent.com links (checked Dec 17), so the owner posts TikTok by hand. Mark tiktok as
   "manual" in queue.json and mention the new video's GitHub link in the end-of-run message.
-- Cadence: at most ONE new post per platform per run (owner wants at most 2 posts a day), oldest
-  unposted video first. The four Dec 14 videos are posted by reminders in the original chat until
+- Cadence (changed Dec 21 at the owner's request, to grow faster): the task runs TWICE a day (00:37 and 12:37
+  Edmonton time). Each run makes one new video and posts at most ONE video per platform, oldest unposted first, so
+  about 2 posts a day per platform, roughly 12 hours apart. Never burst-post several at once on one platform.
+  YouTube stays at 1 a day on Windsor's free plan: if the limit error comes back, skip YouTube this run; if YouTube is
+  3+ videos behind, remind the owner once in the end-of-run message that the Basic plan lifts the cap. The four Dec 14 videos are posted by reminders in the original chat until
   Dec 17; autopilot never posts those (`handled_by: chat`), and posts its own videos from Dec 18 on.
 - Captions: one short punchy line + 3-4 hashtags ending in #didyouknow. Never mention AI.
 
