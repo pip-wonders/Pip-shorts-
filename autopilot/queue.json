@@ -155,6 +155,18 @@
     "instagram": null,
     "tiktok": "manual (TikTok refuses GitHub links)"
    }
+  },
+  {
+   "slug": "big-ben-pennies",
+   "file": "videos/2026-12-22-big-ben-pennies.mp4",
+   "handled_by": "autopilot",
+   "title": "Big Ben Is Kept on Time With a Stack of Old Pennies #shorts",
+   "caption": "The world's most famous clock runs on pocket change 🪙🕰️ #bigben #london #history #didyouknow",
+   "posted": {
+    "youtube": null,
+    "instagram": null,
+    "tiktok": "manual (TikTok refuses GitHub links)"
+   }
   }
  ],
  "autopilot_posting_starts": "2026-12-18",
@@ -179,7 +191,8 @@
   "Rjukan, Norway: three mirrors on a mountain light a sunless town square (idea 1913, cable car 1928, switched on 2013)",
   "Iceland's Elf Lady Stone (Siglufjordur): road crew buried it in 2015, mishaps followed, dug up and power washed in 2016",
   "Hubble's flawed mirror (2 microns too flat, 1990) fixed by COSTAR 'glasses' in 1993; idea came from a hotel showerhead in Munich",
-  "Eiffel Tower: 20-year permit (city could take it in 1910), artists' protest letter 1887, saved as a radio antenna (Ducretet to the Pantheon 1898), concession extended 70 years in 1910"
+  "Eiffel Tower: 20-year permit (city could take it in 1910), artists' protest letter 1887, saved as a radio antenna (Ducretet to the Pantheon 1898), concession extended 70 years in 1910",
+  "Big Ben's Great Clock kept on time with old pennies on the pendulum (each penny = 0.4 s/day, UK Parliament); starlings on the minute hand slowed it 4.5 minutes"
  ],
  "notes": "Owner: at most 2 posts a day; never mention AI in captions. TikTok publishing scope is now granted, but TikTok only pulls video from domains verified for Windsor's app and refuses raw.githubusercontent.com, so TikTok posts are manual for now: the owner uploads in the TikTok app. YouTube: Windsor's 1-upload-a-day limit resets midnight Pacific, which is after this run's start time (00:37 UTC = 16:37 Pacific), so a run can be blocked if an upload already happened that Pacific day. Dec 21: owner asked for faster growth: 2 runs a day, topics steered by view stats (see AUTOPILOT.md 'Picking a topic').",
  "stats": {
