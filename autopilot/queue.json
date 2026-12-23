@@ -179,6 +179,18 @@
     "instagram": "2026-12-23 17949665076388379",
     "tiktok": "manual (TikTok refuses GitHub links)"
    }
+  },
+  {
+   "slug": "empire-state-airport",
+   "file": "videos/2026-12-23-empire-state-airport.mp4",
+   "handled_by": "autopilot",
+   "title": "The Empire State Building Was Supposed to Be an Airport #shorts",
+   "caption": "Built to park airships. Tickets sold: zero 🏙️🎈 #empirestatebuilding #newyork #history #didyouknow",
+   "posted": {
+    "youtube": null,
+    "instagram": null,
+    "tiktok": "manual (TikTok refuses GitHub links)"
+   }
   }
  ],
  "autopilot_posting_starts": "2026-12-18",
@@ -205,16 +217,17 @@
   "Hubble's flawed mirror (2 microns too flat, 1990) fixed by COSTAR 'glasses' in 1993; idea came from a hotel showerhead in Munich",
   "Eiffel Tower: 20-year permit (city could take it in 1910), artists' protest letter 1887, saved as a radio antenna (Ducretet to the Pantheon 1898), concession extended 70 years in 1910",
   "Big Ben's Great Clock kept on time with old pennies on the pendulum (each penny = 0.4 s/day, UK Parliament); starlings on the minute hand slowed it 4.5 minutes",
-  "Sydney Opera House 'spherical solution': 1957 competition, roof unbuildable for ~3 years, every shell cut from one sphere (1961), precast ribs, 1,056,006 tiles, $7M -> $102M, Utzon quit 1966, opened 1973"
+  "Sydney Opera House 'spherical solution': 1957 competition, roof unbuildable for ~3 years, every shell cut from one sphere (1961), precast ribs, 1,056,006 tiles, $7M -> $102M, Utzon quit 1966, opened 1973",
+  "Empire State Building airship dock: 200 ft mooring mast announced Dec 1929 (1,250 ft), gangplank to the street in 7 minutes, Hugo Eckener called it impractical, one 3-minute docking in 40 mph wind Sept 1931, never sold a ticket, became an antenna"
  ],
  "notes": "Owner: at most 2 posts a day; never mention AI in captions. TikTok publishing scope is now granted, but TikTok only pulls video from domains verified for Windsor's app and refuses raw.githubusercontent.com, so TikTok posts are manual for now: the owner uploads in the TikTok app. YouTube: Windsor's 1-upload-a-day limit resets midnight Pacific, which is after this run's start time (00:37 UTC = 16:37 Pacific), so a run can be blocked if an upload already happened that Pacific day. Dec 21: owner asked for faster growth: 2 runs a day, topics steered by view stats (see AUTOPILOT.md 'Picking a topic').",
  "stats": {
-  "date": "2026-12-23 (am run)",
+  "date": "2026-12-23 (pm run)",
   "window": "last 28 days",
   "youtube_top5": [
    [
     "The Golden Gate Bridge Was Almost a Bumblebee",
-    27761
+    27766
    ],
    [
     "What happens if you fold paper 41 times",
@@ -240,11 +253,11 @@
    ],
    [
     "600 Men Lifted a Whole City Block (posted Dec 22, young)",
-    1077
+    1084
    ],
    [
-    "What Aliens See When They Look at Earth",
-    1217
+    "This Town Has No Sun for 6 Months (posted Dec 23, young)",
+    1102
    ]
   ],
   "instagram_top5": [
@@ -257,16 +270,16 @@
     2182
    ],
    [
+    "Iceland elf rock (posted Dec 22 evening)",
+    2174
+   ],
+   [
     "The Navy wanted it black and yellow (Golden Gate)",
     2099
    ],
    [
     "Leaning Tower of Pisa",
     2054
-   ],
-   [
-    "28,800 bath toys",
-    1918
    ]
   ],
   "instagram_bottom3": [
@@ -279,10 +292,10 @@
     168
    ],
    [
-    "Hubble glasses (posted Dec 21)",
-    1435
+    "How big is the biggest star",
+    1427
    ]
   ],
-  "pick": "famous landmark + surprising engineering twist (like Golden Gate / Pisa): the Sydney Opera House shells are all slices of one sphere"
+  "pick": "famous landmark + 'was almost / supposed to be' twist (like Golden Gate, Pisa): the Empire State Building's mast was built as an airship dock"
  }
 }
