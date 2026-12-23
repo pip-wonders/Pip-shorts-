@@ -88,9 +88,17 @@ Set up a project with `bash autopilot/lux/new_lux.sh SLUG` -> /home/claude/SLUG,
 ## Posting (Windsor.ai for Social Media connector)
 - Accounts: YouTube `172853` (channel Pip Wonders), Instagram `17841423727597331` (pip.wonders),
   TikTok `_000TYD8LOEPtoF0aS4gNPZNB8cFYbg5qQOg`.
-- YouTube: youtube_upload_video, privacy_status public, made_for_kids false, category_id 27, title
-  ends with " #shorts", description = caption. Windsor free plan: 1 YouTube upload per day (resets
-  midnight Pacific). If the limit error comes back, leave it for the next run.
+- YouTube has TWO free uploaders, 1 video a day each (owner connected Buffer on Dec 23), so 2 a day in total. A video whose
+  `posted.youtube` in queue.json is a date or starts with SCHEDULED is already handled: never upload it again. For the oldest video still null:
+  1. Windsor: youtube_upload_video, privacy_status public, made_for_kids false, category_id 27, title ends with " #shorts",
+     description = caption. 1 upload per day, resets midnight Pacific.
+  2. If Windsor returns the daily-limit error, use Buffer: organization `6b2c140f599d567cf9059b0b`, channel `6b2c153701be4a856ccd08e2`
+     (YouTube "Pip"). upload_asset with the raw.githubusercontent.com url, then create_post schedulingType automatic, text = caption,
+     metadata.youtube {type short, title, categoryId "27", privacy public, madeForKids false}. Free plan: 1 Short per ROLLING 24 h, counted
+     to the second from the last one sent, so list_posts (status scheduled + sent) and use mode customScheduled at 24 h 5 min after
+     the latest one (shareNow if that has already passed). Write "SCHEDULED in Buffer <time> (post <id>)" in queue.json and replace it
+     with the YouTube id (get_post -> externalLink) on a later run.
+  If the Buffer tools are not in the session, use Windsor only and tell the owner to add the Buffer connector to this scheduled task.
 - Instagram: instagram_create_video_post, share_to_feed true, caption.
 - TikTok: do NOT post. TikTok only downloads from domains verified for Windsor's TikTok app and refuses
   raw.githubusercontent.com links (checked Dec 17), so the owner posts TikTok by hand. Mark tiktok as
@@ -98,9 +106,8 @@ Set up a project with `bash autopilot/lux/new_lux.sh SLUG` -> /home/claude/SLUG,
 - Cadence (changed Dec 21 at the owner's request, to grow faster): the task runs TWICE a day (00:37 and 12:37
   Edmonton time). Each run makes one new video and posts at most ONE video per platform, oldest unposted first, so
   about 2 posts a day per platform, roughly 12 hours apart. Never burst-post several at once on one platform.
-  YouTube stays at 1 a day on Windsor's free plan: if the limit error comes back, skip YouTube this run; if YouTube is
-  3+ videos behind, remind the owner once in the end-of-run message that the Basic plan lifts the cap. The four Dec 14 videos are posted by reminders in the original chat until
-  Dec 17; autopilot never posts those (`handled_by: chat`), and posts its own videos from Dec 18 on.
+  YouTube: 2 a day through Windsor + Buffer as described above. If 6+ videos are waiting for YouTube, tell the owner once.
+  Never post videos marked `handled_by: chat`.
 - Captions: one short punchy line + 3-4 hashtags ending in #didyouknow. Never mention AI.
 
 ## Every run
