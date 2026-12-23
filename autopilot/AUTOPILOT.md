@@ -6,7 +6,21 @@ anything run out, let me know." Each scheduled run follows this file. `queue.jso
 state: what exists, what is posted where, which topics are used. Read both first, update `queue.json`
 and push it at the end of every run.
 
-## The format (what has worked)
+## THE LOOK (since Dec 23 2026, owner's request: "way better quality", 2D characters popping inside a realistic 3D world)
+Every new video uses `autopilot/lux/` (complete example: the Sydney Opera House story, 31 shots). The older kit is only the base layer (core.py, pip.py, cast.py).
+Set up a project with `bash autopilot/lux/new_lux.sh SLUG` -> /home/claude/SLUG, then rewrite script.txt, luxset.py (sets) and shots.py (cast + shots).
+- **World = realistic (lux.py):** procedural noise, normal/bump, roughness maps (wet patches), soft shadows, subsurface, reflections, Fresnel/rim light, distance haze
+  (`haze_all`), emissive bloom (post), filmic tone mapping. Dusk / night / golden hour with warm practical lights beats flat daylight. No plain untextured boxes. Build real-world
+  landmarks from their true geometry and compare with reference photos.
+- **Characters = 2D (ink.py):** flat two-tone ink materials, black line, cream sticker edge, posed on twos, rendered as their own sharp layer. Pip: beret (or hard hat), blue hoodie with drawstrings/zip/pocket, red shoes.
+- **Story, not a fact list:** Pip plus 1-2 original side characters who want something, a running joke, quoted dialogue, one everyday analogy, a last line that pays off the hook. ~165-180 words, 48-55 s, ~30 shots.
+  Every claim needs a source; never write "critics said" or similar without one. No number tags on screen; captions are 1-3 words in sentence case.
+- **Shots:** one function per shot in shots.py (local time from 0), returns camera start/end, lens, focus. Keep faces inside the frame and props off mouths. `./sheet.sh out.jpg s01 s02 ...` = stills of every shot; fix until each reads at a glance.
+- **Render:** jobs.txt + go.sh (`env` every 6th frame at 648x1152, every 3rd for shots marked dense; `ink` every frame at 1080x1920). ~2-2.5 h on 2 cores. Never edit rshot.py while it is running.
+- In final.py update SET (which set each shot uses, drives tint + whip pans) and the shot count (31 in the example) to match shots.py. `bash finish.sh` = mix + composite + encode once render is done.
+- **Finish:** final.py (in-betweens, bloom, whip pans between sets, captions), audio.py (SFX timed to CUTS), score from ElevenLabs `eleven_music_v2_5` (~500 credits, prompt with timed sections, no vocals) saved as music.mp3, norm.sh, then QC on the finished mp4.
+
+## The older format notes (story rules still apply; the look above replaces the visuals)
 - Vertical 1080x1920, 30 fps, 45-55 s. One "huh, I never knew that" true story or science oddity,
   told as a goofy mini-story starring **Pip**: round white head, brown hair tuft, blue hoodie, stick
   limbs, curious and a little clueless, wears a costume that fits the story. Side characters are new

@@ -182,7 +182,7 @@ class Pip:
             for b, s in self.brows:
                 bz = 0.2 + p["browUp"] + (p["eyeS"] - 1) * 0.05
                 key(b, "location", tt, Vector(self._surf(s * 0.17, bz, 0.012)))
-                key(b, "rotation_euler", tt, Vector((0, s * p["browAng"], 0)))
+                key(b, "rotation_euler", tt, Vector((0, -s * p["browAng"], 0)))
 
     def _set_mouth(self, t, m):
         if m == self.mouth_now: return
