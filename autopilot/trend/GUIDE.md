@@ -6,6 +6,9 @@ style of what is trending (Zack D Films type shorts, the viral Claude animations
 **This task NEVER posts, schedules or uploads anything to YouTube, Instagram, TikTok, Buffer or Windsor. It makes one finished video, sends the file, and stops.**
 The older task "Pip Shorts autopilot" (`autopilot/AUTOPILOT.md`) makes and posts its own videos. Leave its files and rules alone; the only thing shared is `topics_done`.
 
+**NAME CHANGE (owner, Dec 25 2026): from the next trend video on, the main character is no longer called "Pip"** because too many channels use that name. Same look, new name. The owner has not picked it yet (suggested: Wimble, Dinkle, Pip Quibble).
+NEW NAME: not chosen yet. Until it is filled in here, never say or write "Pip" in the script, captions or title: call him "this guy" or by his job in the story ("the waiter"). Do not pick a name for the owner.
+
 ## 1. Pick the idea (30-45 min of real research, every run, never from memory)
 Look up, using pages dated in the last 14 days:
 1. What is exploding in short explainer animation now: the newest uploads and view counts of Zack D. Films (vidiq.com/youtube-stats/channel/@zackdfilms/videos/, pulsalto.com, outlierkit.com),
