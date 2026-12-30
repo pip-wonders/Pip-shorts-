@@ -297,6 +297,29 @@
     "how few people it takes to share a birthday"
    ],
    "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "There's Glass Hidden in Your Glow Stick",
+   "type": "A",
+   "topic": "Glow stick: the crack is a glass tube breaking inside; peroxide meets a second chemical and releases energy, but the light comes from the dye; dye decides the colour; warm = brighter but shorter, freezer = slows it so it still glows tomorrow",
+   "sources": [
+    "https://home.howstuffworks.com/light-stick.htm",
+    "https://www.compoundchem.com/2014/10/14/glowsticks/",
+    "https://chem.washington.edu/lecture-demos/kinetics-light-sticks"
+   ],
+   "notes": "The freezer slows the reaction, it does not stop it. Brenda, the sun lounger and 2019 are jokes. Main character has no name. Research: 'Farewell 2026, welcome 2027' Short 51.3M views in 2 days (ScrollSonar, Dec 28), Zack D. Films handshake germs 9.5M in 5 days. Own stats on Dec 30: plane 2027/2026 video 19,035; the other trend videos 1,000 to 1,550. Build tips: inside-the-stick sets and rooms cost 45 to 65 s a 3D frame at 648x1152, ink 5 to 8 s, about 3 hours 35 in all; bends are shape keys (SIMPLE_DEFORM squashed the tube) and loose parts must go through the same bend function; a swinging door needs every frame (FS=a:b:1) or the in-betweens tear; keep glow effects in final.py under about .4 or they burn out to white; hide a number prop until the voice says it; add 'size > 1000' to the skip check in rshot.py in case a killed run leaves a half-written frame. Movement 9.3, brightness 111, black 5 percent.",
+   "different": "Many articles explain glow sticks; no Zack D. Films or Ricks Clips version turned up in search. Ours starts from the sound of the crack and is told through Brenda the dye, a diva who does none of the work, gets all the credit and is forgotten in the freezer since New Year's 2019",
+   "runner_ups": [
+    "why firework bangs arrive late",
+    "what if everyone on Earth jumped at midnight",
+    "how many balloons it takes to lift a person",
+    "why birds can sit on power lines",
+    "why static shocks are worse in winter",
+    "the penguin who outranks soldiers in Norway",
+    "why confetti falls so slowly"
+   ],
+   "posted_by": "owner"
   }
  ]
 }
