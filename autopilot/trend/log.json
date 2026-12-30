@@ -1,16 +1,302 @@
 {
  "videos": [
-  {"date": "2026-12-24", "title": "How Fast Santa Really Has to Go", "type": "E", "topic": "Physics of Santa: 92 million homes in 31 hours = 822 a second, 650 miles per second, plasma, carrot test", "different": "Pip as the new elf doing the maths, Gary the reindeer, Santa is 26", "posted_by": "owner"},
-  {"date": "2026-12-24", "title": "Your Microwave Has Dead Spots (And Your Food Is in One)", "type": "A", "topic": "Microwave dead spots: standing waves, why the plate spins but the middle never moves, chocolate melts ~6 cm apart, speed of light from the gap", "sources": ["https://www.open.edu/openlearn/science-maths-technology/science/physics-and-astronomy/physics/measure-the-speed-light-your-microwave", "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html", "https://www.comsol.com/blogs/why-does-a-microwave-heat-food-unevenly/", "https://www.iflscience.com/tiktok-reveals-youve-probably-been-using-your-microwave-wrong-and-science-agrees-61257"], "different": "Zack D. Films posted 'How Microwaves Work' (27 s, Nov 29). Ours is a different question: cold spots, the middle of the plate, and chocolate, told through Sheila the leftover sprout who only wants to be warm", "runner_ups": ["how one dead bulb affects a Christmas light string", "moon illusion for the December Cold Moon", "why ice cracks in a drink", "static shocks in winter"], "posted_by": "owner"},
-  {"date": "2026-12-24", "title": "This Plane Takes Off in 2027 and Lands in 2026", "type": "B", "topic": "New Year flight Hong Kong to Los Angeles lands the year before it takes off: midnight as a moving line, the International Date Line, flying back west skips Jan 1", "sources": ["https://abc7news.com/post/cathay-pacific-flight-880-new-years-departs-hong-kong-2025-lands-lax-2024/15736032/", "https://www.timeanddate.com/time/flights-land-before-leave.html", "https://oceanservice.noaa.gov/facts/international-date-line.html", "https://skift.com/2024/09/24/3-days-2-nights-1-flight-cathay-pacifics-new-time-bending-route/"], "different": "News sites cover the 'time travel flight' every January. Ours asks what it does to a birthday: Mabel turns 80 on Jan 1, flies back to 79, then flies west and skips the day. Searched for a Zack D. Films version and found none", "runner_ups": ["the New Year ball exists because fireworks were banned", "why champagne corks pop", "what if everyone jumped at midnight", "why fireworks have colours"], "posted_by": "owner"},
-  {"date": "2026-12-25", "title": "Ice Is Slippery Because It's Lonely", "type": "A", "topic": "Why ice is slippery: not pressure melting; top-layer water molecules have nobody above to bond to, hang on with 2 hydrogen bonds instead of 4 and roll like marbles; not slippery at -100 C, slipperiest at -7 C", "sources": ["https://iop.uva.nl/content/news/2018/05/the-slipperiness-of-ice-explained.html", "https://www.sciencedaily.com/releases/2018/05/180509121544.htm", "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/", "https://www.livescience.com/62621-why-is-ice-slippery.html", "https://www.sciencebase.com/science-blog/pressure-can-melt-ice-but-not-enough.html"], "notes": "Scientists still debate the full answer (friction heat and the 2025 Saarland amorphization idea also play a part). The elephant is a rough comparison: Quanta says a skier would need to weigh thousands of kilograms. Quadrillions per boot is our own estimate.", "different": "Searched for a Zack D. Films or Ricks Clips version and found none. Ours turns the science into Doug, a top-layer molecule with nobody above him to hold, who ends up stuck to Pip's face. Running gag: an elephant in a toque on skates. Timed to the World Juniors in Edmonton (starts Dec 26)", "runner_ups": ["the New Year ball began as a time signal for ships (and Greenwich counts the start of the drop, New York the end)", "why champagne corks pop", "why your tongue sticks to cold metal", "why snow squeaks when it is very cold", "why Zambonis use hot water", "static shocks in winter", "why fireworks have colours"], "posted_by": "owner"},
-  {"date": "2026-12-25", "title": "This Bottle Breaks the Sound Barrier", "type": "E", "topic": "Champagne cork pop: the CO2 escapes faster than sound and passes the cork, makes shock diamonds like a rocket, freezes to about -89 C, all in about a millisecond; the cork swells and will not fit back", "sources": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC6754238", "https://www.sciencenews.org/article/co2-champagne-bottles-shock-waves-mach-disk", "https://www.livescience.com/champagne-bottle-opening-creates-shockwaves.html", "https://publishing.aip.org/publications/latest-content/uncorking-champagne-bottle-produces-supersonic-shock-waves/", "https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage", "https://www.enviedechamp.com/en/blog/28-why-is-the-champagne-cork-shaped-like-a-mushroom"], "notes": "Numbers are for a room-temperature bottle (20 C): about 7.5 bar, gas near -89 C by calculation, cork about 15 m/s (33 mph). Cork 31 mm wide squeezed into an 18 mm neck.", "different": "Searched for Zack D. Films and Ricks Clips versions and found none. Told through Norbert the cork, who hates being free and wants back in", "runner_ups": ["the New Year ball began as a time signal for ships", "why fireworks have colours", "why firework bangs arrive late", "what if everyone jumped at midnight", "why static shocks are worse in winter", "why your tongue sticks to cold metal", "why confetti falls so slowly"], "posted_by": "owner"},
-  {"date": "2026-12-26", "title": "Idaho Threw 76 Beavers Out of a Plane (On Purpose)", "type": "C", "topic": "Idaho's 1948 beaver drop: 76 beavers parachuted into the mountains in boxes that open themselves; Geronimo the test beaver, who climbed back in by himself and stayed in the box after his real flight", "sources": ["https://www.scientificamerican.com/blog/running-ponies/why-76-beavers-were-forced-to-skydive-into-the-idaho-wilderness-in-1948/", "https://www.smithsonianmag.com/air-space-magazine/beavers-on-parachutes-144129480/", "https://www.smithsonianmag.com/smart-news/time-beavers-parachuted-idahos-backcountry-180953918/", "https://www.popsci.com/environment/beaver-drop-idaho/", "https://en.wikipedia.org/wiki/Beaver_drop"], "notes": "75 of 76 survived; one got out of its box in the air and fell. The video only says 75 out of 76 made it. The drop numbers on the crate and the free flight card are jokes. Main character has no name in it ('this guy'). Render tip: light tree off, one joined mesh per pine and extra frames only where things move fast; still about 4 hours.", "different": "Short clips about the beaver drop already exist on YouTube (view counts could not be read); no Zack D. Films or Ricks Clips version turned up. Ours is told through Geronimo as a grumpy frequent flyer and shows how the self-opening box works, ending on the true detail that he stayed in the box", "runner_ups": ["what if everyone on Earth jumped at midnight", "why firework bangs arrive late", "the New Year ball began as a time signal for ships", "the penguin who outranks soldiers in Norway", "why static shocks are worse in winter", "how a cat always lands on its feet", "how many balloons it takes to lift a person"], "posted_by": "owner"},
-  {"date": "2026-12-26", "title": "Your Phone Knows You Dropped It Before It Lands", "type": "A", "topic": "How a phone feels a fall: a tiny weight on springs (the accelerometer) tells it which way is up, and reads zero when everything falls together; old laptops used that to park the hard drive, Apple patented a mid-air twist", "sources": ["https://en.wikipedia.org/wiki/Accelerometer", "https://arxiv.org/pdf/1507.02224", "https://wcm-cce.cldnet.analog.com/media/en/analog-dialogue/volume-39/number-4/articles/using-accelerometers-to-protect-hard-drives.pdf", "https://doc.comsol.com/6.4/doc/com.comsol.help.models.mems.surface_micromachined_accelerometer/models.mems.surface_micromachined_accelerometer.pdf", "https://www.route-fifty.com/cybersecurity/2003/10/ibm-lands-on-park-place/294481", "https://techcrunch.com/2014/12/02/apple-patents-an-iphone-drop-protection-mechanism-that-changes-device-angle-in-freefall/", "https://abc7.com/post/your-next-iphone-could-fall-like-a-cat/427120/"], "notes": "Half a second is for a drop from hand height (about 1.2 m; Analog Devices gives 432 ms from 3 feet). 'Lighter than a grain of sand' is our own sum: a textbook proof mass of 448 x 100 x 2 micrometres is about 0.2 micrograms. The Apple patent (US 8,903,519, 2014) shifts the phone with its vibration motor; we found no sign it ever shipped. The ball marked GRAVITY and the cat phone are jokes. Main character has no name ('this guy'). Render tip: almost everything that moves is an ink prop, so the 3D background needs few frames; about 2.5 hours in all.", "different": "Viral reels cover the touchscreen and the keyboard; no Zack D. Films or Ricks Clips version of this turned up. Ours asks what your phone feels when it falls, told through Gordon, the deadpan weight on springs who knows about every drop and can do nothing. New Year's rooftop setting", "runner_ups": ["what if everyone on Earth jumped at midnight", "why firework bangs arrive late", "why fireworks look round from every side", "the New Year ball began as a time signal for ships", "why static shocks are worse in winter", "why noise cancelling headphones make more noise", "why your tongue sticks to cold metal"], "posted_by": "owner"},
-  {"date": "2026-12-27", "title": "The Statue of Liberty Is Secretly Brown", "type": "D", "topic": "Liberty is copper: shiny like a penny in 1886, dull, dark, then green about twenty years later; 1906 plan to paint her, public protest, Army engineers found the patina protects her; only the inside was painted", "sources": ["https://en.wikipedia.org/wiki/Statue_of_Liberty", "https://www.history.com/articles/statue-of-liberty-green-color-change", "https://www.nps.gov/stli/historyculture/statue-statistics.htm", "https://archive.copper.org/education/liberty/liberty_reclothed3.php", "https://historyfacts.com/us-history/fact/the-statue-of-liberty-was-originally-brown/"], "notes": "Sources give $62,000 or $62,800 and differ on when she was fully green (1906 to about 1920), so the script says 'about twenty years later, green'. 'One sheet of paper' = less than 0.005 inch of copper lost in the first 100 years (Copper Development Association). Skin is 3/32 inch, about two pennies (NPS). The painter, Linda and the lady's face are jokes. Main character has no name ('this guy'). Render tip: face shots take about 60 s a frame because of the copper material; ink face parts must not cast shadows (lset.py), and anything falling needs every frame. About 3.5 hours in all.", "different": "Searched for Zack D. Films and Ricks Clips versions and found none (PBS and ACS have plain explainers on why she is green). Ours is about the time they nearly painted her, told through a hopeful painter and Linda, a seagull in a flowered hat who is against it", "runner_ups": ["what if everyone on Earth jumped at midnight", "the New Year ball began as a time signal for ships", "the penguin who outranks soldiers in Norway", "why firework bangs arrive late", "how many balloons it takes to lift a person", "why plane windows have a tiny hole", "why static shocks are worse in winter"], "posted_by": "owner"},
-  {"date": "2026-12-27", "title": "The Plane Window You Lean On Isn't the Window", "type": "A", "topic": "Airplane window layers: the sheet you touch is only a plastic scratch pane, the outside pane holds the pressure, the middle pane is a backup with a bleed hole; frost round the hole is damp cabin air, mostly breath", "sources": ["https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371", "https://thepointsguy.com/news/what-are-airplane-windows-made-of/", "https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes", "https://www.iflscience.com/why-is-there-a-tiny-hole-in-airplane-windows-82433", "https://migflug.com/afterburner/dry-cabin-air-why-airliner-humidity-so-low-787-composite/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7126907"], "notes": "'About a thousand pounds' is our own sum: 11 psi inside minus 3.4 outside (Gizmodo, 737) on about 0.085 square metres of window (an assumed size). 'Thousands of flights', Brian and the spider are jokes. Main character has no name. Windsor's daily YouTube quota was used up, so the pick was made without our own stats. Render tip: see-through ink needs 24+ samples or it looks grainy; glass must be a single sheet, not a thick slab; air puffs as ink props keep the 3D cheap; anything flying in (the piano) needs every frame plus mb. About 2 hours in all.", "different": "Many articles explain the hole; no Zack D. Films or Ricks Clips version turned up. His 'Why Airplane Bathrooms Have Ashtrays' had 13.9M views in 3 days. Ours says the window you touch is not the window, told through Brian, the deadpan backup pane in a sweatband who looks out the window all day", "runner_ups": ["what if everyone on Earth jumped at midnight", "the New Year ball began as a time signal for ships", "the penguin who outranks soldiers in Norway", "why firework bangs arrive late", "how many balloons it takes to lift a person", "why static shocks are worse in winter", "why noise cancelling headphones make more noise"], "posted_by": "owner"},
-  {"date": "2026-12-28", "title": "You're Closest to the Sun in January (So Why Are You Freezing?)", "type": "E", "topic": "Perihelion: Earth is closest to the sun in the first week of January, 3 million miles closer than July; tilt smears the same sunbeam over twice the ground; Earth moves faster so northern winter is almost 5 days shorter than summer; farthest day is July 5", "sources": ["https://www.farmersalmanac.com/aphelion-and-perihelion", "https://owaves.com/perihelion/", "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/", "https://earthsky.org/tonight/years-shortest-season-starts-with-december-solstice/", "https://www.popsci.com/perihelion-solstice-seasons/", "https://aa.usno.navy.mil/faq/seasons_orbit"], "notes": "Perihelion 2027 is Jan 3 02:33 UTC = Jan 2, 7:33 pm in Edmonton; aphelion is July 5. 'Twice the ground' is our own sum for noon at 40 degrees north, January against July (about 2.1 times; about 3.7 times in Edmonton). Campfire: 3.3 percent of 8 feet is about 3 inches. Seasons are the northern ones. EarthSky's '1.5 million miles' is against the average distance, not July. Carol, the freezer and the refund are jokes. Main character has no name. Build tips: pip package global-land-mask gives real coastlines for an Earth texture; space sets cost about 15-20 s a frame, the daytime street about 60 s; name every see-through glow mesh exactly 'glow' or it cuts holes in the ink; keep signs above 70 percent of the height or they hit the captions; anything moving fast on a screen needs every frame. Movement scored 7.5 (target 8), black 9 percent because of the space shots. About 3 hours in all.", "different": "Plain articles explain perihelion every January; no Zack D. Films or Ricks Clips version turned up. Ours is told through Carol, a snow lady who wants to be as far from the sun as possible, looks up the farthest day and books a beach trip for July 5", "runner_ups": ["what if everyone on Earth jumped at midnight", "the penguin who outranks soldiers in Norway", "the New Year ball began as a time signal for ships", "2027 starts at many different moments around the world", "how many balloons it takes to lift a person", "why birds can sit on power lines", "why firework bangs arrive late"], "posted_by": "owner"},
-  {"date": "2026-12-28", "title": "The New Year's Ball Drop Is Backwards", "type": "D", "topic": "Time balls: from 1829/1833 a dropping ball was a clock signal for ships, read the moment it STARTED to fall; Times Square (since 1907) counts when it stops; one minute of clock error is up to 17 miles at sea", "sources": ["https://www.rmg.co.uk/royal-observatory/attractions/greenwich-time-ball", "https://www.history.com/articles/how-times-square-became-the-home-of-new-years-eve", "https://en.wikipedia.org/wiki/Time_ball", "https://nauticalninja.pages.dev/sailing_guides/celestial_navigation/time-and-nautical-almanac", "https://www.foxnews.com/lifestyle/times-squares-legendary-new-years-eve-ball-takes-new-meaning-countdown-2027-begins"], "notes": "17 miles = 15 nautical miles at the equator, the maximum; about 13 at New York's latitude, 11 at London's. A clock set one minute fast makes you think you are further west than you are, so sailing east you run aground early: the ending is right. The Greenwich ball is out of action during a restoration, so the script does not say it still drops. The captain, the catch on the mast and the cow are jokes. Main character has no name. Own stats on Dec 28: plane 2027/2026 video 18,981 views, other trend videos 800 to 1,500. Build tips: about 35 s per 3D frame and 5 s per ink frame, 3 hours 15 in all; check the first and last frame of the hook for cropped heads; props that jump need every frame (FS=a:b:1); captions can be moved lower for one shot in final.py; the speech model download may hit a rate limit, wait and retry. Movement 8.4, brightness 114, black 8 percent.", "different": "Articles explain the ship clock origin; no Zack D. Films or Ricks Clips version turned up. Ours says New York does it the wrong way round, told through a stern old sea captain (Edna) who celebrates a minute early and sails into a field", "runner_ups": ["what if everyone on Earth jumped at midnight", "the penguin who outranks soldiers in Norway", "2027 starts at many different moments around the world", "how many balloons it takes to lift a person", "why birds can sit on power lines", "why firework bangs arrive late", "why static shocks are worse in winter"], "posted_by": "owner"},
-  {"date": "2026-12-29", "title": "This Walrus Is in Two Years at Once", "type": "E", "topic": "Diomede Islands: Little Diomede (Alaska) and Big Diomede (Russia) are 2.4 miles apart with the date line between them, 21 hours apart, so one sees 2027 start at 3 am on its own New Year's Eve; the sea between usually freezes", "sources": ["https://en.wikipedia.org/wiki/Diomede_Islands", "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/", "https://www.mentalfloss.com/geography/little-diomede-big-diomede-russia-alaska"], "notes": "21 hours is winter time (20 in summer). 'About an hour' is our own sum: 2.4 miles at a normal walk is about 48 minutes, a bit more on ice. Crossing without permission is illegal (Mental Floss). Murray, the fireworks and the time machine are jokes; the islands are drawn closer and steeper than they are. Main character has no name. Follows up on our plane 2027/2026 video (19,022 views in the last-28-days stats on Dec 29, best of the trend videos). Build tips: year numbers as foil balloons must be one row per year when two years share a frame (stacked digits read as 2020/2726); no strong lights near the camera on snow; a prop that moves in 3D in front of an ink character needs every frame and the env frame held on twos in final.py (s07); do not cover the flip of a calendar with the answer already showing; year/number tags as ink props stay crisp. About 45 s per 3D frame, 5 to 7 s per ink frame, about 4 hours 30 in all. Movement 7.2 (target 8), brightness 113, black 4 percent.", "different": "Geography channels and articles cover the two islands; no Zack D. Films or Ricks Clips version turned up in search. Ours is told through Murray, a deadpan walrus lying across the date line with his face in 2027 and his butt in 2026, asked what next year is like", "runner_ups": ["what if everyone on Earth jumped at midnight", "how many balloons it takes to lift a person", "the penguin who outranks soldiers in Norway", "2027 takes 26 hours to reach the whole world", "why birds can sit on power lines", "why firework bangs arrive late", "why static shocks are worse in winter"], "posted_by": "owner"}
+  {
+   "date": "2026-12-24",
+   "title": "How Fast Santa Really Has to Go",
+   "type": "E",
+   "topic": "Physics of Santa: 92 million homes in 31 hours = 822 a second, 650 miles per second, plasma, carrot test",
+   "different": "Pip as the new elf doing the maths, Gary the reindeer, Santa is 26",
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Your Microwave Has Dead Spots (And Your Food Is in One)",
+   "type": "A",
+   "topic": "Microwave dead spots: standing waves, why the plate spins but the middle never moves, chocolate melts ~6 cm apart, speed of light from the gap",
+   "sources": [
+    "https://www.open.edu/openlearn/science-maths-technology/science/physics-and-astronomy/physics/measure-the-speed-light-your-microwave",
+    "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html",
+    "https://www.comsol.com/blogs/why-does-a-microwave-heat-food-unevenly/",
+    "https://www.iflscience.com/tiktok-reveals-youve-probably-been-using-your-microwave-wrong-and-science-agrees-61257"
+   ],
+   "different": "Zack D. Films posted 'How Microwaves Work' (27 s, Nov 29). Ours is a different question: cold spots, the middle of the plate, and chocolate, told through Sheila the leftover sprout who only wants to be warm",
+   "runner_ups": [
+    "how one dead bulb affects a Christmas light string",
+    "moon illusion for the December Cold Moon",
+    "why ice cracks in a drink",
+    "static shocks in winter"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "This Plane Takes Off in 2027 and Lands in 2026",
+   "type": "B",
+   "topic": "New Year flight Hong Kong to Los Angeles lands the year before it takes off: midnight as a moving line, the International Date Line, flying back west skips Jan 1",
+   "sources": [
+    "https://abc7news.com/post/cathay-pacific-flight-880-new-years-departs-hong-kong-2025-lands-lax-2024/15736032/",
+    "https://www.timeanddate.com/time/flights-land-before-leave.html",
+    "https://oceanservice.noaa.gov/facts/international-date-line.html",
+    "https://skift.com/2024/09/24/3-days-2-nights-1-flight-cathay-pacifics-new-time-bending-route/"
+   ],
+   "different": "News sites cover the 'time travel flight' every January. Ours asks what it does to a birthday: Mabel turns 80 on Jan 1, flies back to 79, then flies west and skips the day. Searched for a Zack D. Films version and found none",
+   "runner_ups": [
+    "the New Year ball exists because fireworks were banned",
+    "why champagne corks pop",
+    "what if everyone jumped at midnight",
+    "why fireworks have colours"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Ice Is Slippery Because It's Lonely",
+   "type": "A",
+   "topic": "Why ice is slippery: not pressure melting; top-layer water molecules have nobody above to bond to, hang on with 2 hydrogen bonds instead of 4 and roll like marbles; not slippery at -100 C, slipperiest at -7 C",
+   "sources": [
+    "https://iop.uva.nl/content/news/2018/05/the-slipperiness-of-ice-explained.html",
+    "https://www.sciencedaily.com/releases/2018/05/180509121544.htm",
+    "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/",
+    "https://www.livescience.com/62621-why-is-ice-slippery.html",
+    "https://www.sciencebase.com/science-blog/pressure-can-melt-ice-but-not-enough.html"
+   ],
+   "notes": "Scientists still debate the full answer (friction heat and the 2025 Saarland amorphization idea also play a part). The elephant is a rough comparison: Quanta says a skier would need to weigh thousands of kilograms. Quadrillions per boot is our own estimate.",
+   "different": "Searched for a Zack D. Films or Ricks Clips version and found none. Ours turns the science into Doug, a top-layer molecule with nobody above him to hold, who ends up stuck to Pip's face. Running gag: an elephant in a toque on skates. Timed to the World Juniors in Edmonton (starts Dec 26)",
+   "runner_ups": [
+    "the New Year ball began as a time signal for ships (and Greenwich counts the start of the drop, New York the end)",
+    "why champagne corks pop",
+    "why your tongue sticks to cold metal",
+    "why snow squeaks when it is very cold",
+    "why Zambonis use hot water",
+    "static shocks in winter",
+    "why fireworks have colours"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "This Bottle Breaks the Sound Barrier",
+   "type": "E",
+   "topic": "Champagne cork pop: the CO2 escapes faster than sound and passes the cork, makes shock diamonds like a rocket, freezes to about -89 C, all in about a millisecond; the cork swells and will not fit back",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6754238",
+    "https://www.sciencenews.org/article/co2-champagne-bottles-shock-waves-mach-disk",
+    "https://www.livescience.com/champagne-bottle-opening-creates-shockwaves.html",
+    "https://publishing.aip.org/publications/latest-content/uncorking-champagne-bottle-produces-supersonic-shock-waves/",
+    "https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage",
+    "https://www.enviedechamp.com/en/blog/28-why-is-the-champagne-cork-shaped-like-a-mushroom"
+   ],
+   "notes": "Numbers are for a room-temperature bottle (20 C): about 7.5 bar, gas near -89 C by calculation, cork about 15 m/s (33 mph). Cork 31 mm wide squeezed into an 18 mm neck.",
+   "different": "Searched for Zack D. Films and Ricks Clips versions and found none. Told through Norbert the cork, who hates being free and wants back in",
+   "runner_ups": [
+    "the New Year ball began as a time signal for ships",
+    "why fireworks have colours",
+    "why firework bangs arrive late",
+    "what if everyone jumped at midnight",
+    "why static shocks are worse in winter",
+    "why your tongue sticks to cold metal",
+    "why confetti falls so slowly"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Idaho Threw 76 Beavers Out of a Plane (On Purpose)",
+   "type": "C",
+   "topic": "Idaho's 1948 beaver drop: 76 beavers parachuted into the mountains in boxes that open themselves; Geronimo the test beaver, who climbed back in by himself and stayed in the box after his real flight",
+   "sources": [
+    "https://www.scientificamerican.com/blog/running-ponies/why-76-beavers-were-forced-to-skydive-into-the-idaho-wilderness-in-1948/",
+    "https://www.smithsonianmag.com/air-space-magazine/beavers-on-parachutes-144129480/",
+    "https://www.smithsonianmag.com/smart-news/time-beavers-parachuted-idahos-backcountry-180953918/",
+    "https://www.popsci.com/environment/beaver-drop-idaho/",
+    "https://en.wikipedia.org/wiki/Beaver_drop"
+   ],
+   "notes": "75 of 76 survived; one got out of its box in the air and fell. The video only says 75 out of 76 made it. The drop numbers on the crate and the free flight card are jokes. Main character has no name in it ('this guy'). Render tip: light tree off, one joined mesh per pine and extra frames only where things move fast; still about 4 hours.",
+   "different": "Short clips about the beaver drop already exist on YouTube (view counts could not be read); no Zack D. Films or Ricks Clips version turned up. Ours is told through Geronimo as a grumpy frequent flyer and shows how the self-opening box works, ending on the true detail that he stayed in the box",
+   "runner_ups": [
+    "what if everyone on Earth jumped at midnight",
+    "why firework bangs arrive late",
+    "the New Year ball began as a time signal for ships",
+    "the penguin who outranks soldiers in Norway",
+    "why static shocks are worse in winter",
+    "how a cat always lands on its feet",
+    "how many balloons it takes to lift a person"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Your Phone Knows You Dropped It Before It Lands",
+   "type": "A",
+   "topic": "How a phone feels a fall: a tiny weight on springs (the accelerometer) tells it which way is up, and reads zero when everything falls together; old laptops used that to park the hard drive, Apple patented a mid-air twist",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Accelerometer",
+    "https://arxiv.org/pdf/1507.02224",
+    "https://wcm-cce.cldnet.analog.com/media/en/analog-dialogue/volume-39/number-4/articles/using-accelerometers-to-protect-hard-drives.pdf",
+    "https://doc.comsol.com/6.4/doc/com.comsol.help.models.mems.surface_micromachined_accelerometer/models.mems.surface_micromachined_accelerometer.pdf",
+    "https://www.route-fifty.com/cybersecurity/2003/10/ibm-lands-on-park-place/294481",
+    "https://techcrunch.com/2014/12/02/apple-patents-an-iphone-drop-protection-mechanism-that-changes-device-angle-in-freefall/",
+    "https://abc7.com/post/your-next-iphone-could-fall-like-a-cat/427120/"
+   ],
+   "notes": "Half a second is for a drop from hand height (about 1.2 m; Analog Devices gives 432 ms from 3 feet). 'Lighter than a grain of sand' is our own sum: a textbook proof mass of 448 x 100 x 2 micrometres is about 0.2 micrograms. The Apple patent (US 8,903,519, 2014) shifts the phone with its vibration motor; we found no sign it ever shipped. The ball marked GRAVITY and the cat phone are jokes. Main character has no name ('this guy'). Render tip: almost everything that moves is an ink prop, so the 3D background needs few frames; about 2.5 hours in all.",
+   "different": "Viral reels cover the touchscreen and the keyboard; no Zack D. Films or Ricks Clips version of this turned up. Ours asks what your phone feels when it falls, told through Gordon, the deadpan weight on springs who knows about every drop and can do nothing. New Year's rooftop setting",
+   "runner_ups": [
+    "what if everyone on Earth jumped at midnight",
+    "why firework bangs arrive late",
+    "why fireworks look round from every side",
+    "the New Year ball began as a time signal for ships",
+    "why static shocks are worse in winter",
+    "why noise cancelling headphones make more noise",
+    "why your tongue sticks to cold metal"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "The Statue of Liberty Is Secretly Brown",
+   "type": "D",
+   "topic": "Liberty is copper: shiny like a penny in 1886, dull, dark, then green about twenty years later; 1906 plan to paint her, public protest, Army engineers found the patina protects her; only the inside was painted",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+    "https://www.history.com/articles/statue-of-liberty-green-color-change",
+    "https://www.nps.gov/stli/historyculture/statue-statistics.htm",
+    "https://archive.copper.org/education/liberty/liberty_reclothed3.php",
+    "https://historyfacts.com/us-history/fact/the-statue-of-liberty-was-originally-brown/"
+   ],
+   "notes": "Sources give $62,000 or $62,800 and differ on when she was fully green (1906 to about 1920), so the script says 'about twenty years later, green'. 'One sheet of paper' = less than 0.005 inch of copper lost in the first 100 years (Copper Development Association). Skin is 3/32 inch, about two pennies (NPS). The painter, Linda and the lady's face are jokes. Main character has no name ('this guy'). Render tip: face shots take about 60 s a frame because of the copper material; ink face parts must not cast shadows (lset.py), and anything falling needs every frame. About 3.5 hours in all.",
+   "different": "Searched for Zack D. Films and Ricks Clips versions and found none (PBS and ACS have plain explainers on why she is green). Ours is about the time they nearly painted her, told through a hopeful painter and Linda, a seagull in a flowered hat who is against it",
+   "runner_ups": [
+    "what if everyone on Earth jumped at midnight",
+    "the New Year ball began as a time signal for ships",
+    "the penguin who outranks soldiers in Norway",
+    "why firework bangs arrive late",
+    "how many balloons it takes to lift a person",
+    "why plane windows have a tiny hole",
+    "why static shocks are worse in winter"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "The Plane Window You Lean On Isn't the Window",
+   "type": "A",
+   "topic": "Airplane window layers: the sheet you touch is only a plastic scratch pane, the outside pane holds the pressure, the middle pane is a backup with a bleed hole; frost round the hole is damp cabin air, mostly breath",
+   "sources": [
+    "https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371",
+    "https://thepointsguy.com/news/what-are-airplane-windows-made-of/",
+    "https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes",
+    "https://www.iflscience.com/why-is-there-a-tiny-hole-in-airplane-windows-82433",
+    "https://migflug.com/afterburner/dry-cabin-air-why-airliner-humidity-so-low-787-composite/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7126907"
+   ],
+   "notes": "'About a thousand pounds' is our own sum: 11 psi inside minus 3.4 outside (Gizmodo, 737) on about 0.085 square metres of window (an assumed size). 'Thousands of flights', Brian and the spider are jokes. Main character has no name. Windsor's daily YouTube quota was used up, so the pick was made without our own stats. Render tip: see-through ink needs 24+ samples or it looks grainy; glass must be a single sheet, not a thick slab; air puffs as ink props keep the 3D cheap; anything flying in (the piano) needs every frame plus mb. About 2 hours in all.",
+   "different": "Many articles explain the hole; no Zack D. Films or Ricks Clips version turned up. His 'Why Airplane Bathrooms Have Ashtrays' had 13.9M views in 3 days. Ours says the window you touch is not the window, told through Brian, the deadpan backup pane in a sweatband who looks out the window all day",
+   "runner_ups": [
+    "what if everyone on Earth jumped at midnight",
+    "the New Year ball began as a time signal for ships",
+    "the penguin who outranks soldiers in Norway",
+    "why firework bangs arrive late",
+    "how many balloons it takes to lift a person",
+    "why static shocks are worse in winter",
+    "why noise cancelling headphones make more noise"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "You're Closest to the Sun in January (So Why Are You Freezing?)",
+   "type": "E",
+   "topic": "Perihelion: Earth is closest to the sun in the first week of January, 3 million miles closer than July; tilt smears the same sunbeam over twice the ground; Earth moves faster so northern winter is almost 5 days shorter than summer; farthest day is July 5",
+   "sources": [
+    "https://www.farmersalmanac.com/aphelion-and-perihelion",
+    "https://owaves.com/perihelion/",
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://earthsky.org/tonight/years-shortest-season-starts-with-december-solstice/",
+    "https://www.popsci.com/perihelion-solstice-seasons/",
+    "https://aa.usno.navy.mil/faq/seasons_orbit"
+   ],
+   "notes": "Perihelion 2027 is Jan 3 02:33 UTC = Jan 2, 7:33 pm in Edmonton; aphelion is July 5. 'Twice the ground' is our own sum for noon at 40 degrees north, January against July (about 2.1 times; about 3.7 times in Edmonton). Campfire: 3.3 percent of 8 feet is about 3 inches. Seasons are the northern ones. EarthSky's '1.5 million miles' is against the average distance, not July. Carol, the freezer and the refund are jokes. Main character has no name. Build tips: pip package global-land-mask gives real coastlines for an Earth texture; space sets cost about 15-20 s a frame, the daytime street about 60 s; name every see-through glow mesh exactly 'glow' or it cuts holes in the ink; keep signs above 70 percent of the height or they hit the captions; anything moving fast on a screen needs every frame. Movement scored 7.5 (target 8), black 9 percent because of the space shots. About 3 hours in all.",
+   "different": "Plain articles explain perihelion every January; no Zack D. Films or Ricks Clips version turned up. Ours is told through Carol, a snow lady who wants to be as far from the sun as possible, looks up the farthest day and books a beach trip for July 5",
+   "runner_ups": [
+    "what if everyone on Earth jumped at midnight",
+    "the penguin who outranks soldiers in Norway",
+    "the New Year ball began as a time signal for ships",
+    "2027 starts at many different moments around the world",
+    "how many balloons it takes to lift a person",
+    "why birds can sit on power lines",
+    "why firework bangs arrive late"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "The New Year's Ball Drop Is Backwards",
+   "type": "D",
+   "topic": "Time balls: from 1829/1833 a dropping ball was a clock signal for ships, read the moment it STARTED to fall; Times Square (since 1907) counts when it stops; one minute of clock error is up to 17 miles at sea",
+   "sources": [
+    "https://www.rmg.co.uk/royal-observatory/attractions/greenwich-time-ball",
+    "https://www.history.com/articles/how-times-square-became-the-home-of-new-years-eve",
+    "https://en.wikipedia.org/wiki/Time_ball",
+    "https://nauticalninja.pages.dev/sailing_guides/celestial_navigation/time-and-nautical-almanac",
+    "https://www.foxnews.com/lifestyle/times-squares-legendary-new-years-eve-ball-takes-new-meaning-countdown-2027-begins"
+   ],
+   "notes": "17 miles = 15 nautical miles at the equator, the maximum; about 13 at New York's latitude, 11 at London's. A clock set one minute fast makes you think you are further west than you are, so sailing east you run aground early: the ending is right. The Greenwich ball is out of action during a restoration, so the script does not say it still drops. The captain, the catch on the mast and the cow are jokes. Main character has no name. Own stats on Dec 28: plane 2027/2026 video 18,981 views, other trend videos 800 to 1,500. Build tips: about 35 s per 3D frame and 5 s per ink frame, 3 hours 15 in all; check the first and last frame of the hook for cropped heads; props that jump need every frame (FS=a:b:1); captions can be moved lower for one shot in final.py; the speech model download may hit a rate limit, wait and retry. Movement 8.4, brightness 114, black 8 percent.",
+   "different": "Articles explain the ship clock origin; no Zack D. Films or Ricks Clips version turned up. Ours says New York does it the wrong way round, told through a stern old sea captain (Edna) who celebrates a minute early and sails into a field",
+   "runner_ups": [
+    "what if everyone on Earth jumped at midnight",
+    "the penguin who outranks soldiers in Norway",
+    "2027 starts at many different moments around the world",
+    "how many balloons it takes to lift a person",
+    "why birds can sit on power lines",
+    "why firework bangs arrive late",
+    "why static shocks are worse in winter"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "This Walrus Is in Two Years at Once",
+   "type": "E",
+   "topic": "Diomede Islands: Little Diomede (Alaska) and Big Diomede (Russia) are 2.4 miles apart with the date line between them, 21 hours apart, so one sees 2027 start at 3 am on its own New Year's Eve; the sea between usually freezes",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diomede_Islands",
+    "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/",
+    "https://www.mentalfloss.com/geography/little-diomede-big-diomede-russia-alaska"
+   ],
+   "notes": "21 hours is winter time (20 in summer). 'About an hour' is our own sum: 2.4 miles at a normal walk is about 48 minutes, a bit more on ice. Crossing without permission is illegal (Mental Floss). Murray, the fireworks and the time machine are jokes; the islands are drawn closer and steeper than they are. Main character has no name. Follows up on our plane 2027/2026 video (19,022 views in the last-28-days stats on Dec 29, best of the trend videos). Build tips: year numbers as foil balloons must be one row per year when two years share a frame (stacked digits read as 2020/2726); no strong lights near the camera on snow; a prop that moves in 3D in front of an ink character needs every frame and the env frame held on twos in final.py (s07); do not cover the flip of a calendar with the answer already showing; year/number tags as ink props stay crisp. About 45 s per 3D frame, 5 to 7 s per ink frame, about 4 hours 30 in all. Movement 7.2 (target 8), brightness 113, black 4 percent.",
+   "different": "Geography channels and articles cover the two islands; no Zack D. Films or Ricks Clips version turned up in search. Ours is told through Murray, a deadpan walrus lying across the date line with his face in 2027 and his butt in 2026, asked what next year is like",
+   "runner_ups": [
+    "what if everyone on Earth jumped at midnight",
+    "how many balloons it takes to lift a person",
+    "the penguin who outranks soldiers in Norway",
+    "2027 takes 26 hours to reach the whole world",
+    "why birds can sit on power lines",
+    "why firework bangs arrive late",
+    "why static shocks are worse in winter"
+   ],
+   "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "You Could Fall to London in 40 Minutes",
+   "type": "B",
+   "topic": "Gravity tunnel: a dead straight tunnel New York to London needs no engine, about 40 minutes; Tokyo or the far side of the planet take about the same, because a longer tunnel starts steeper; needs zero air, rock hot enough to melt gold, and somebody has to catch you or you fall back",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gravity_train",
+    "https://ar5iv.arxiv.org/html/1308.1342"
+   ],
+   "notes": "'About forty minutes' covers the real range: about 42 for short tunnels, 38.2 straight through the middle (both sources). Own sums with a standard Earth density model: London 41.5 min, about 7,700 mph at the middle, 373 miles deep; Tokyo 40.2 min; far side 38.2 min. Swing is 'almost' the same time (true for small swings). Rock that deep is around 1,500 C, gold melts at 1,064 C (general knowledge, no page opened for it). Nigel, the sandwich and the fish are jokes. Main character has no name. Own stats on Dec 29: plane 2027/2026 video 19,031, best of the trend videos; folding paper 22,889. Build tips: moving tunnels cost 100 s a frame at 648x1152, fast motion-blurred ones look fine at 576x1024 with 3 samples (15 to 25 s) held on twos in final.py (HOLD); streets 45 s, space 20 to 30 s, ink 4 to 8 s; growing 3D shapes need every frame; run ink last. Movement 10.0, brightness 99, black 7 percent. About 3 hours 40 in all.",
+   "different": "Zack D. Films has a short on drilling a hole through the Earth. Ours is not about the hole: it is a ride with no engine between real cities, the surprise is that every tunnel takes the same time, and the ending is Nigel, a mole whose only job is to catch you, on his tea break",
+   "runner_ups": [
+    "how many balloons it takes to lift a person",
+    "what if everyone on Earth jumped at midnight",
+    "why firework bangs arrive late",
+    "why birds can sit on power lines",
+    "why static shocks are worse in winter",
+    "the penguin who outranks soldiers in Norway",
+    "how few people it takes to share a birthday"
+   ],
+   "posted_by": "owner"
+  }
  ]
 }
