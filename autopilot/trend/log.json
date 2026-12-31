@@ -343,6 +343,30 @@
     "why confetti falls so slowly"
    ],
    "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "If This Elevator's Brakes Fail, It Falls UP",
+   "type": "A",
+   "topic": "Elevator counterweight: it weighs about as much as the car at half load, so the motor only tips a seesaw; a nearly empty car is lighter, so if the brake fails it goes up; four to eight cables and one is usually enough; safety jaws grab the rails; newer elevators also need protection against overspeeding upward",
+   "sources": [
+    "https://elevatorworld.com/article/elevators-tend-to-fall-upward-too",
+    "https://explainthatstuff.com/how-elevators-work.html",
+    "https://science.howstuffworks.com/science-vs-myth/everyday-myths/question730.htm",
+    "https://jafita.com/acop-vs-ucmp-elevator/"
+   ],
+   "notes": "Counterweight = empty car plus about 40 to 50 percent of its rated load. Barb, the seesaw, 1926 and the statue are jokes. Main character has no name. Research: Zack D. Films 'How Vending Machines Work' 1.59M views in 11 hours and 'Why Airplane Bathrooms Have Ashtrays' 15.1M in 7 days (Pulsalto, data to Dec 30); 'Where do pilots sleep on long flights?' 28.9M in 2 days (shortstrends). Own stats on Dec 31: plane 2027/2026 video 19,048, other trend videos 1,000 to 1,550. Build tips: eset.py (now in studio/) has the shaft, open-front car, machine room, brake, lobby and rooftop sets; 24 to 45 s a 3D frame, 5 s an ink frame, about 3 hours 20 in all; when the camera rides with a moving object and mb is on, the camera must be keyed every frame in rshot.py or the wrong thing blurs; keep moving cars clear of wall beams; lamps flashing past must be evened out in final.py or the shot strobes; set the caption time by hand after an added pause. Movement 9.8, brightness 79 (night), black 13 percent.",
+   "different": "Many articles explain elevator safety; no Zack D. Films or Ricks Clips version turned up in search. Ours asks why it falls UP and tells it through Barb, the counterweight in curlers on the other end of your cables, until he brings a marble statue of himself and she is the one who falls up",
+   "runner_ups": [
+    "the elevator close-door button",
+    "why firework bangs arrive late",
+    "how many balloons it takes to lift a person",
+    "why birds can sit on power lines",
+    "why static shocks are worse in winter",
+    "the penguin who outranks soldiers in Norway",
+    "why confetti falls so slowly"
+   ],
+   "posted_by": "owner"
   }
  ]
 }
