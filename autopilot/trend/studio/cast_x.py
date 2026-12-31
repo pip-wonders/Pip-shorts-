@@ -6,7 +6,9 @@ from core import *
 from xset import *
 OL = ink.core_outline; I = ink.ink
 from pip import Pip, pose, P as POSES
-def act0(p, *a, **k): p.act(0, pose(*a, **k), .04, antic=0, over=0)
+def act0(p, *a, **k):
+    from pip import BASE, BODY, ARMS, HEAD, FACE
+    p._clear_after(0); p.cur = {**BASE, **pose(*a, **k)}; p._apply_keys(0, p.cur, BODY + ARMS + HEAD + FACE); p._set_mouth(0, p.cur["mouth"])
 def hide(p, *names):
     for o in p.root.children_recursive:
         if o.name.split(".")[0] in names: CA.hide_tree(o)

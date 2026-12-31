@@ -320,6 +320,29 @@
     "why confetti falls so slowly"
    ],
    "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Nobody Can Aim a Smiley Face Firework",
+   "type": "E",
+   "topic": "Shaped fireworks: a flat smiley of star pellets on cardboard inside a ball; every star flies straight out so the tiny pattern becomes a giant one, but it stays flat and nobody can steer which way the ball faces when it bursts, so from the side a smile is just a line; crews fire several at once so one faces the crowd",
+   "sources": [
+    "https://www.salon.com/2022/07/02/we-asked-experts-how-they-make-fireworks-that-explode-into-shapes",
+    "https://www.livescience.com/33369-fireworks-shapes-patterns-pyrotechnics.html",
+    "https://science.howstuffworks.com/innovation/everyday-innovations/firework-shapes.htm"
+   ],
+   "notes": "No estimates in the script. Salon's experts say edge-on a smiley 'would appear to look like a straight line'. Deb, the order form, the moon and the snowmen are jokes. Main character has no name. Research: a New Year 2027 Short at 51.3M views in about 2 days (ScrollSonar, Dec 28); Ras Al Khaimah plans the world's largest firework shell on Dec 31 (Gulf News). The Zack D. Films list we could open was dated Dec 9. Own stats on Dec 30: plane 2027/2026 video 19,040, other trend videos 1,000 to 1,550. Build tips: fw.py (now in studio/) draws fireworks from real 3D points through the shot camera in the final step, so they cost no 3D render time and any tilt, yaw or roll of the smiley is one number (needs the cam.json that rshot.py must save per shot and the fx hook in final.py comp); act0 in cast_x.py must set the pose at frame 0 or every shot opens on 2 rest-pose frames; when the camera flies fast, key riding props on exact frames (k*2/30), not .06 s, or they hop; about 26 s per 3D frame, 4 to 8 s per ink frame. Movement 7.9 (target 8), brightness 96, black 6 percent. About 2 hours in all.",
+   "different": "Many articles explain shaped fireworks; no Zack D. Films or Ricks Clips version turned up in search. Ours is about the failure: Deb the badger ordered one smile for midnight, gets a line, runs round to where the smile is perfect, and that one opens upside down",
+   "runner_ups": [
+    "why firework bangs arrive late",
+    "what if everyone on Earth jumped at midnight",
+    "how many balloons it takes to lift a person",
+    "why birds can sit on power lines",
+    "why static shocks are worse in winter",
+    "the penguin who outranks soldiers in Norway",
+    "why confetti falls so slowly"
+   ],
+   "posted_by": "owner"
   }
  ]
 }
