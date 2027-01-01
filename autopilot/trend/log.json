@@ -394,6 +394,32 @@
     "why confetti falls so slowly"
    ],
    "posted_by": "owner"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "This Horse Is One Day Old. He Just Turned One",
+   "type": "E",
+   "topic": "Racehorse birthday: every Thoroughbred in the northern hemisphere turns a year older on January 1, so a foal born on New Year's Eve is officially one the next day and races horses almost a year older; farms keep barn lights on in winter, or use a mask with a blue light over one eye, so mares start their season early and foal about eleven months later, right after New Year's",
+   "sources": [
+    "https://www.racingpost.com/bloodstock/now-thats-what-you-call-a-close-shave-disaster-narrowly-avoided-as-foal-arrives-in-early-hours-of-new-years-day-a7WqP5a1IjjF/",
+    "https://www.thoroughbreddailynews.com/universal-birthdate-no-joke/",
+    "https://www.kentuckyderby.com/horses/news/why-do-thoroughbreds-share-the-same-birth-date-of-new-years-day",
+    "https://thehorse.com/?p=18385",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8819327",
+    "https://horseracingsense.com/why-thoroughbred-racehorses-same-birthday/"
+   ],
+   "notes": "No estimates in the script. 'Up north' matters: in the southern hemisphere the birthday is August 1. Lights and masks do not work on every mare every winter. Walter, the four minutes, the moustache and the brain dial are jokes. Main character has no name (called 'this guy'). Research: Zack D. Films bats in a golf net 2.55M in 14 hours and airplane bathroom ashtrays 15.1M in 7 days (Pulsalto, data to Dec 30); 'Where do pilots sleep' 31.5M in 3 days (shortstrends, Jan 1). Own stats Jan 1: plane 2027/2026 video 19,100, other trend videos 1,000 to 1,550. Build tips: wcast.py (horse rig: foal and adult, party hats, light mask, blower) and wset.py (straw stall, snowy paddock at sunrise, starting gate and track, lit barn, giant eye, brain room with a dial) are now in studio/; rshot.py now takes opt track (moving camera), ones (ink on every frame; final.py must then read ink_f, see ONES) and sh (shutter), light tree off and 6 samples; 25 to 30 s a stall frame, 7 to 15 s outdoors, ink 3 to 7 s, about 3 hours in all. Signs and text under a moving camera need a 3D frame every 2 to 4 frames or the letters smear; fast pans past signs need a short shutter (.22); in 9:16 keep two characters within x +-.75 at 4 m. Movement 8.2, brightness 103, black 7 percent.",
+   "different": "No Zack D. Films or Ricks Clips version turned up in search. Ours follows Walter, born four minutes before midnight, who is officially one on his first day alive, shows how farms trick the mares with light, and ends with the giant one-year-olds asking how old he is",
+   "runner_ups": [
+    "the penguin who is a general in Norway (and is secretly the third penguin)",
+    "why birds can sit on power lines",
+    "why static shocks are worse in winter",
+    "the elevator close-door button",
+    "why firework bangs arrive late",
+    "where the Quadrantids get their name (a constellation that was deleted)",
+    "why confetti falls so slowly"
+   ],
+   "posted_by": "owner"
   }
  ]
 }
