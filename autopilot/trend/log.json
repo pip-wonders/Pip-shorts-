@@ -367,6 +367,33 @@
     "why confetti falls so slowly"
    ],
    "posted_by": "owner"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "How Many Balloons Would It Take to Steal You?",
+   "type": "B",
+   "topic": "Lifting a person with party balloons: about 7,000; one lifts four pennies, 100 a pineapple, 1,000 a porcupine; the helium does not pull, heavier air falls underneath and shoves; balloons go limp in about a day, tying one every ten seconds takes nineteen hours; coming down means popping them one at a time",
+   "sources": [
+    "https://www.omnicalculator.com/insights/science/how-many-helium-balloons-to-lift-you",
+    "https://www.sciencefocus.com/science/how-many-helium-balloons-would-it-take-to-make-me-float",
+    "https://science.howstuffworks.com/transport/flight/modern/question185.htm",
+    "https://howthingsfly.si.edu/Lighter-Than-Air",
+    "https://www.balloon-decoration-guide.com/duration-of-balloons.html",
+    "https://sciencenotes.org/why-do-helium-balloons-deflate-and-sink/",
+    "https://home.nps.gov/articles/acadia-porcupines.htm"
+   ],
+   "notes": "7,000 is an estimate: about 10 g of useful lift per 11-inch balloon (Omni) and a 70 kg person. Other sources run from about 5,000 (ignores the rubber) to 10,000. Four pennies = 4 x 2.5 g; nineteen hours = 7,000 x 10 s; latex floats about 12 to 24 hours. Kevin and the last balloon are jokes. Main character has no name. Research: Zack D. Films 'Why Airplane Bathrooms Have Ashtrays' 15.1M in 7 days (Pulsalto, Dec 30); a New Year 2027 Short 51.3M in about 2 days (ScrollSonar, Dec 28). Own stats Dec 31: number/what-if videos lead (plane 2027/2026 19.1k, folding paper 22.9k), most others 1-2k. Render tips: light tree off and 5 samples in rshot.py looks the same and is about twice as fast; where 3D things pass in front of ink characters render the world on every even frame and hold it on twos (HOLD in final.py), otherwise holes appear; never parent 3D props to a 'pip' root (they turn into ink)",
+   "different": "Zack D. Films has shorts on how many balloons lift a house and on Ohio's 1986 balloon launch. Ours lifts YOU, shows that the helium does nothing (sleeping atoms) and that air shoves, makes it a race against leaking, and asks how you get down, answered by Kevin, a porcupine who just wants to fly",
+   "runner_ups": [
+    "where pilots sleep on long flights",
+    "how few people it takes to share a birthday",
+    "why birds can sit on power lines",
+    "why firework bangs arrive late",
+    "the penguin who outranks soldiers in Norway",
+    "why static shocks are worse in winter",
+    "why confetti falls so slowly"
+   ],
+   "posted_by": "owner"
   }
  ]
 }
