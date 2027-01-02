@@ -446,6 +446,33 @@
    ],
    "notes": "7,000 is rounded from the common 7,200 volt neighbourhood line (lines run about 4,000 to 35,000). Lines are often bare, some have a weather coating. Dry feathers insulate, so the danger is skin (wrist, feet) touching a grounded part. We left out the claim that birds avoid the biggest lines because of ultraviolet flashes: the 2014 paper calls it a hypothesis. Phyllis, the living room, the slide and the popcorn are jokes. Main character has no name. Research: an animated short on how electricity gets to your wall 32.9M views in 1 day, 'Where do pilots sleep' 31.5M in 3 days (shortstrends, Jan 1); Zack D. Films 'How Vending Machines Work' 6.35M in 35 hours, 'Why Pigeons Bob Their Heads' 4.03M in 3 days (Pulsalto, Dec 30). Own stats Jan 1: plane 2027/2026 19,105, other trend videos 1,000 to 1,550. Build tips: bset.py (town seen from a giant stranded wire, pole, volt meter, flat-slide living room, steep slide, eagle pole) and bcast.py (round bird and eagle rigs with wings, lids, beak) are now in studio/; a bird facing us has her LEFT foot on the right of the picture; digits that change need every frame around the switch (FS=a:b:1) or they smear; draw sparks under the ink layer so they never cover faces; about 20 s a 3D frame, 3 to 5 s an ink frame, about 3 hours 15 in all. Movement 8.5, brightness 132, black 2 percent.",
    "posted_by": "owner"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "You Wished on a Grain of Sand",
+   "type": "E",
+   "topic": "Shooting stars for the Quadrantid meteor shower (peak night Jan 3-4 2027): most are grains of sand, squashed air heats them, not friction, about 25 miles a second, gone in about a second, leftovers drift down as dust",
+   "sources": [
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+    "https://starwalk.space/en/news/quadrantid-meteor-shower",
+    "https://www.space.com/3113-meteors-meteor-showers-science.html",
+    "https://www.scientificamerican.com/article/the-science-of-shooting-stars/",
+    "https://arxiv.org/abs/1508.02418",
+    "https://www.nasa.gov/feature/goddard/2021/tiny-meteors-leave-smoke-in-atmosphere-nasa-studying-it",
+    "https://eos.org/research-spotlights/shooting-stars-and-cosmic-dust-help-form-clouds-fertilize-plankton"
+   ],
+   "different": "We found no Zack D. Films short on this. Told from the side of Dave, one grain who drifted for over 200 years, gets wished on in his last second and has no idea what a pony is; he comes back as dust on the windowsill, still drawing ponies",
+   "runner_ups": [
+    "the penguin who is a general in Norway (save for Penguin Awareness Day, Jan 20; he became a dad-to-be in Aug 2026)",
+    "why static shocks are worse in winter",
+    "why your house smells to guests but not to you",
+    "the elevator close-door button",
+    "how few people it takes to share a birthday",
+    "what if the space station gets a hole",
+    "where the Quadrantids get their name"
+   ],
+   "notes": "'Over two hundred years' comes from a study that puts the core of the stream at about 200 to 300 years old. 92,000 mph is our own conversion of 41 km/s. 'Hotter than lava': about 2,000 C (Scientific American) against about 1,200 C for lava (general knowledge, no page opened). One popular science site still says friction; Space.com and Scientific American say compression. Dust step: NASA and Eos say meteor smoke falls to Earth over several years, so 'might be Dave' is a joke on a true fact. Dave, the police ball, the pony and the drawings are jokes. Main character has no name. Research: 'What If the Space Station Gets a Hole?' 26.8M views in 4 days (shortstrends, Jan 2), Zack D. Films 'Turning The Great Pyramid Into A Ball Drop' 5.11M in 18 hours (Pulsalto, data to Dec 30), 'Can a Polar Bear Bite Through Solid Ice?' about 7M in 44 hours (clip-short). Own stats Jan 2: plane 2027/2026 19,121, other trend videos 1,000 to 1,550. Used one voice take to save credits (voice 793 + music 654). Build tips: mset.py (snowy hill and village, asteroid, Earth from space with city lights, pencil tip, hot air balls, window room, dusty sill macro), mcast.py (pom hat guy, grain-of-sand rig, family, air balls, sketches, stopwatch) and earthmap.py are now in studio/; run earthmap.py in the project first. About 10 to 12 s a 3D frame, 2 to 5 s an ink frame, about 2 hours 20 in all. grid_mesh height functions get LOCAL x, y: add the loc; raise an arm with lShR, lShF points it at the camera and hides the face; keep faces above 70 percent of the height; CAPY in final.py moves the caption per shot; a digit switch and glowing balls need every frame (FS=a:b:1); start go.sh with setsid or a tool timeout kills it; after moving an ink prop re-render the 3D frames too or its old shadow stays. Movement 8.3, brightness 101, black 10 percent (night and space).",
+   "posted_by": "owner"
   }
  ]
 }
