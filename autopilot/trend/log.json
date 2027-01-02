@@ -420,6 +420,32 @@
     "why confetti falls so slowly"
    ],
    "posted_by": "owner"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "This Bird Is Standing on 7,000 Volts",
+   "type": "A",
+   "topic": "Why a bird can sit on a bare power line: both feet are at the same voltage, so electricity gains nothing by going through her; touching the pole (a way to the ground) changes that; in eagle country utilities space parts at least 60 inches apart or cover them",
+   "sources": [
+    "https://engineering.mit.edu/ask-an-engineer/how-do-birds-sit-on-high-voltage-power-lines-without-getting-electrocuted",
+    "https://energized.edison.com/stories/why-can-birds-sit-safely-on-power-lines",
+    "https://engineerfix.com/are-residential-power-lines-insulated/",
+    "https://hackaday.com/2016/02/22/a-field-guide-to-the-north-american-utility-pole",
+    "https://eagles.org/take-action/avian-friendly-power-lines/",
+    "https://www.fws.gov/story/avoidance-and-minimization-measures-power-lines"
+   ],
+   "different": "Many articles explain it; no Zack D. Films or Ricks Clips version turned up in search. Ours makes electricity a character who only wants to reach the ground, shows the bird as a perfectly flat slide, and ends with him waiting by Phyllis's foot for one big stretch, which she knows",
+   "runner_ups": [
+    "the penguin who is a general in Norway",
+    "why static shocks are worse in winter",
+    "the elevator close-door button",
+    "why pigeons bob their heads",
+    "why firework bangs arrive late",
+    "why confetti falls so slowly",
+    "where the Quadrantids get their name"
+   ],
+   "notes": "7,000 is rounded from the common 7,200 volt neighbourhood line (lines run about 4,000 to 35,000). Lines are often bare, some have a weather coating. Dry feathers insulate, so the danger is skin (wrist, feet) touching a grounded part. We left out the claim that birds avoid the biggest lines because of ultraviolet flashes: the 2014 paper calls it a hypothesis. Phyllis, the living room, the slide and the popcorn are jokes. Main character has no name. Research: an animated short on how electricity gets to your wall 32.9M views in 1 day, 'Where do pilots sleep' 31.5M in 3 days (shortstrends, Jan 1); Zack D. Films 'How Vending Machines Work' 6.35M in 35 hours, 'Why Pigeons Bob Their Heads' 4.03M in 3 days (Pulsalto, Dec 30). Own stats Jan 1: plane 2027/2026 19,105, other trend videos 1,000 to 1,550. Build tips: bset.py (town seen from a giant stranded wire, pole, volt meter, flat-slide living room, steep slide, eagle pole) and bcast.py (round bird and eagle rigs with wings, lids, beak) are now in studio/; a bird facing us has her LEFT foot on the right of the picture; digits that change need every frame around the switch (FS=a:b:1) or they smear; draw sparks under the ink layer so they never cover faces; about 20 s a 3D frame, 3 to 5 s an ink frame, about 3 hours 15 in all. Movement 8.5, brightness 132, black 2 percent.",
+   "posted_by": "owner"
   }
  ]
 }
